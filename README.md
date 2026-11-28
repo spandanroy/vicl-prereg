@@ -4,6 +4,18 @@ These are the plans, code, freeze records and results of a series of pre-registe
 k = 3 demonstrations, 448 px). They are part of PhD research at IIT Hyderabad on compute-aware test-time adaptation
 for visual in-context models.
 
+## Start here: the router result (G0b)
+
+| what | file |
+|---|---|
+| frozen plan (written before any outcome) | [`PLAN_D1A_G0B.md`](PLAN_D1A_G0B.md) |
+| code that ran | [`g0b.py`](g0b.py), [`g0b_queue.sh`](g0b_queue.sh) |
+| SHA-256 hashes of plan and code, recorded at freeze | [`runs/g0b_freeze.txt`](runs/g0b_freeze.txt) |
+| results against the frozen gate | [`G0B_RESULTS.md`](G0B_RESULTS.md), [`runs/g0b.json`](runs/g0b.json) |
+
+The headline numbers (error 0.33 → 0.23; −0.073 vs the best fixed action, 95% CI [−0.086, −0.059]; 16.3× compute) come
+from `G0B_RESULTS.md`. The section "Checking the freeze" below verifies the hashes.
+
 ## How each study was run
 
 1. **A plan was written before any outcome.** It fixed the data split, conditions, metrics, decision gate and what
