@@ -1,0 +1,5 @@
+5b7408a64f93c74bd2415012fcb4f4db0e7f71b76f11a005015eb365ccde267f  PLAN_D1A_G0B.md (sha256), frozen 2026-11-27 14:31:08 before the first outcome run (grids set after the disclosed CAL pilot)
+fe7a6a63c5ea8dae5dac9d16468b1e08cefee5451503959daf70e535111e003e  g0b.py
+e1b537c8f206c160841aec1453b297e5be68a261574e0aa51a2cfba5160de05d  g0b_queue.sh
+645961f13d4bdd586a3834646379f34e44722845fa897d79cd9a93de21579c57  g0b_pilot.py
+a7670b7d60761c5ac1d709b7f3272eb7448da6cc7757417c6403715b1a1bea66  g0b_pilot2.py

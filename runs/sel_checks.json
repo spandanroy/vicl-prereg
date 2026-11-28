@@ -1,0 +1,45 @@
+{
+ "blocks_disjoint": true,
+ "blocks": {
+  "SMOKE": [
+   0,
+   10
+  ],
+  "CAL": [
+   10,
+   110
+  ],
+  "G0": [
+   110,
+   310
+  ],
+  "G0B": [
+   310,
+   510
+  ],
+  "TUNE": [
+   510,
+   590
+  ],
+  "EVAL": [
+   590,
+   890
+  ]
+ },
+ "g0b_checks_ok": true,
+ "reuse": {
+  "clean": {
+   "mean_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "dark:0.018": {
+   "mean_abs": 0.0,
+   "max_abs": 0.0
+  }
+ },
+ "reuse_ok": true,
+ "feat_deterministic": true,
+ "feat_query_mask_independent": true,
+ "feat_finite": true,
+ "ok": true
+}

@@ -1,0 +1,77 @@
+{
+ "data": {
+  "n_rows": 10000,
+  "n_classes": 1000,
+  "classes_are_0_999": true,
+  "rows_per_class_all_10": true,
+  "size_mismatch_rows": 1,
+  "size_mismatch_row_ids_excluded_from_sampling": [
+   6307
+  ],
+  "size_mismatch_rows_detail": [
+   [
+    6307,
+    "peregine_falcon",
+    [
+     224,
+     224
+    ],
+    [
+     960,
+     480
+    ]
+   ]
+  ],
+  "non_binary_mask_rows": 0,
+  "non_binary_pixels": 0,
+  "note_nonbinary": "masks already binary {0,255}",
+  "empty_mask_rows": 0,
+  "ok": true
+ },
+ "loo_unit_test": {
+  "loo_err_max_all_actions": 0.0,
+  "icl_prompt_query_ids_ok": true,
+  "negative_control_err_min": 0.45724576711654663,
+  "ok": true
+ },
+ "norm_matches_processor": true,
+ "deterministic": {
+  "gamma": true,
+  "dehaze": true,
+  "smooth": true,
+  "noise_repeatable": true
+ },
+ "equivalence": {
+  "k3_fp32": {
+   "max_abs_diff_batched_vs_ref": 0.00013190507888793945,
+   "max_abs_diff_G1_vs_ref": 0.0,
+   "mask_iou_agreement_batched_vs_ref": 1.0,
+   "negative_control_max_abs_diff_unpatched_batch_vs_ref": 0.9989560842514038,
+   "negative_control_mask_iou_agreement": 0.0
+  },
+  "k3_bf16": {
+   "max_abs_diff_batched_vs_ref": 0.003531157970428467,
+   "max_abs_diff_G1_vs_ref": 0.003531157970428467,
+   "mask_iou_agreement_batched_vs_ref": 1.0,
+   "negative_control_max_abs_diff_unpatched_batch_vs_ref": 0.9993489384651184,
+   "negative_control_mask_iou_agreement": 0.0
+  },
+  "k2_fp32": {
+   "max_abs_diff_batched_vs_ref": 7.599592208862305e-05,
+   "max_abs_diff_G1_vs_ref": 0.0,
+   "mask_iou_agreement_batched_vs_ref": 1.0,
+   "negative_control_max_abs_diff_unpatched_batch_vs_ref": 0.9990779161453247,
+   "negative_control_mask_iou_agreement": 0.0
+  },
+  "k2_bf16": {
+   "max_abs_diff_batched_vs_ref": 0.0,
+   "max_abs_diff_G1_vs_ref": 0.0,
+   "mask_iou_agreement_batched_vs_ref": 1.0,
+   "negative_control_max_abs_diff_unpatched_batch_vs_ref": 0.9990156292915344,
+   "negative_control_mask_iou_agreement": 0.0
+  }
+ },
+ "equivalence_ok": true,
+ "max_mem_gb": 13.758041381835938,
+ "ok": true
+}

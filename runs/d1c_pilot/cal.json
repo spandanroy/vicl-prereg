@@ -1,0 +1,225 @@
+{
+ "clean_iou": 0.8681290745735168,
+ "n": 40,
+ "kinds": {
+  "expo": [
+   {
+    "value": 0.5,
+    "drop": -0.002036452293395996
+   },
+   {
+    "value": 0.35,
+    "drop": -0.007732093334197998
+   },
+   {
+    "value": 0.25,
+    "drop": -0.012001216411590576
+   },
+   {
+    "value": 0.18,
+    "drop": -0.0028827786445617676
+   },
+   {
+    "value": 0.12,
+    "drop": 0.00040656328201293945
+   },
+   {
+    "value": 0.08,
+    "drop": -0.0009196996688842773
+   },
+   {
+    "value": 0.05,
+    "drop": 0.00939863920211792
+   },
+   {
+    "value": 0.03,
+    "drop": 0.039115846157073975
+   }
+  ],
+  "lowc": [
+   {
+    "value": 0.5,
+    "drop": -0.011715114116668701
+   },
+   {
+    "value": 0.35,
+    "drop": -0.019367516040802002
+   },
+   {
+    "value": 0.25,
+    "drop": -0.016116619110107422
+   },
+   {
+    "value": 0.18,
+    "drop": -0.01109081506729126
+   },
+   {
+    "value": 0.12,
+    "drop": -0.0016207695007324219
+   },
+   {
+    "value": 0.08,
+    "drop": 0.0053923726081848145
+   },
+   {
+    "value": 0.05,
+    "drop": 0.009628593921661377
+   }
+  ],
+  "cast": [
+   {
+    "value": 0.2,
+    "drop": -0.006850302219390869
+   },
+   {
+    "value": 0.35,
+    "drop": -0.012511134147644043
+   },
+   {
+    "value": 0.5,
+    "drop": -0.018919050693511963
+   },
+   {
+    "value": 0.65,
+    "drop": -0.023066997528076172
+   },
+   {
+    "value": 0.8,
+    "drop": -0.021364986896514893
+   },
+   {
+    "value": 0.9,
+    "drop": -0.02083367109298706
+   }
+  ],
+  "salt": [
+   {
+    "value": 0.02,
+    "drop": -0.006934523582458496
+   },
+   {
+    "value": 0.05,
+    "drop": 0.01346886157989502
+   },
+   {
+    "value": 0.1,
+    "drop": -0.004648566246032715
+   },
+   {
+    "value": 0.15,
+    "drop": 0.01756429672241211
+   },
+   {
+    "value": 0.2,
+    "drop": 0.019845664501190186
+   },
+   {
+    "value": 0.3,
+    "drop": 0.0654364824295044
+   },
+   {
+    "value": 0.4,
+    "drop": 0.10097378492355347
+   }
+  ],
+  "jpeg": [
+   {
+    "value": 30,
+    "drop": 0.0007268786430358887
+   },
+   {
+    "value": 20,
+    "drop": 0.003912448883056641
+   },
+   {
+    "value": 15,
+    "drop": -0.00444716215133667
+   },
+   {
+    "value": 10,
+    "drop": 0.0009104609489440918
+   },
+   {
+    "value": 7,
+    "drop": 0.024756550788879395
+   },
+   {
+    "value": 5,
+    "drop": 0.028230667114257812
+   },
+   {
+    "value": 3,
+    "drop": 0.11728578805923462
+   },
+   {
+    "value": 2,
+    "drop": 0.20424407720565796
+   }
+  ],
+  "grad": [
+   {
+    "value": 0.5,
+    "drop": 0.0005263686180114746
+   },
+   {
+    "value": 0.7,
+    "drop": -0.0033105015754699707
+   },
+   {
+    "value": 0.8,
+    "drop": -0.003990650177001953
+   },
+   {
+    "value": 0.9,
+    "drop": -0.003967583179473877
+   },
+   {
+    "value": 0.95,
+    "drop": -0.00398331880569458
+   },
+   {
+    "value": 0.98,
+    "drop": -0.003711402416229248
+   }
+  ]
+ },
+ "severity": {
+  "expo": {
+   "mild": 0.03,
+   "harsh": 0.03
+  },
+  "lowc": {
+   "mild": 0.05,
+   "harsh": 0.05
+  },
+  "cast": {
+   "mild": 0.9,
+   "harsh": 0.9
+  },
+  "salt": {
+   "mild": 0.4,
+   "harsh": 0.4
+  },
+  "jpeg": {
+   "mild": 2,
+   "harsh": 2
+  },
+  "grad": {
+   "mild": 0.98,
+   "harsh": 0.98
+  }
+ },
+ "log": [
+  "expo mild: target 0.15 not reached (max drop 0.039); using 0.03",
+  "expo harsh: target 0.30 not reached (max drop 0.039); using 0.03",
+  "lowc mild: target 0.15 not reached (max drop 0.010); using 0.05",
+  "lowc harsh: target 0.30 not reached (max drop 0.010); using 0.05",
+  "cast mild: target 0.15 not reached (max drop -0.007); using 0.9",
+  "cast harsh: target 0.30 not reached (max drop -0.007); using 0.9",
+  "salt mild: target 0.15 not reached (max drop 0.101); using 0.4",
+  "salt harsh: target 0.30 not reached (max drop 0.101); using 0.4",
+  "jpeg harsh: target 0.30 not reached (max drop 0.204); using 2",
+  "grad mild: target 0.15 not reached (max drop 0.001); using 0.98",
+  "grad harsh: target 0.30 not reached (max drop 0.001); using 0.98"
+ ]
+}

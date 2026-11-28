@@ -1,0 +1,4 @@
+0152736cdc48af1c18e6c02ee1d256f1113f6d87bd37c39d779bdcde820909b7  PLAN_D1A_SEL.md (sha256), frozen 2026-11-27 20:28:07 before the first outcome run
+5f9a493c0e977eaa92090e9db7cbd6283a900669ff00e859c3cffb8ca9a5b0c3  sel.py
+5574af15b5f5edb2884fe2f8469c41d2cc8a98a5a7a802172515a86f3e25d6fd  sel_queue.sh
+fe7a6a63c5ea8dae5dac9d16468b1e08cefee5451503959daf70e535111e003e  g0b.py

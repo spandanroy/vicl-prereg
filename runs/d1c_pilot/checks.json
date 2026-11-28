@@ -1,0 +1,41 @@
+{
+ "expo": {
+  "deterministic": true,
+  "changed": 0.5263330340385437
+ },
+ "lowc": {
+  "deterministic": true,
+  "changed": 0.21209405362606049
+ },
+ "cast": {
+  "deterministic": true,
+  "changed": 0.18504475057125092
+ },
+ "salt": {
+  "deterministic": true,
+  "changed": 0.07478906959295273
+ },
+ "jpeg": {
+  "deterministic": true,
+  "changed": 0.025671232491731644
+ },
+ "grad": {
+  "deterministic": true,
+  "changed": 0.2707636058330536
+ },
+ "wb": {
+  "shape_ok": true,
+  "range_ok": true
+ },
+ "median": {
+  "shape_ok": true,
+  "range_ok": true
+ },
+ "loceq": {
+  "shape_ok": true,
+  "range_ok": true
+ },
+ "sep_reproduces_sel_feats_maxdiff": 0.0,
+ "f1_reproduces_maxdiff": 0.0,
+ "ok": true
+}
